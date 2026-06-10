@@ -5,10 +5,10 @@ Colección de prompts, scripts y utilidades para trabajar con Claude de Anthropi
 ## Contenido
 
 - `prompts/` — Prompts reutilizables por área de trabajo
-- `scripts/` — Scripts de automatizacion para tareas repetitivas
+- `scripts/` — Scripts de automatización para tareas repetitivas
 - `docs/` — Documentación y guías de uso
 
-## Requierimientos
+## Requerimientos
 
 - Python 3.10 o superior
 - Acceso a la API de Anthropic (`ANTHROPIC_API_KEY`)
